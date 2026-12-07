@@ -1,0 +1,27 @@
+{
+  "colorGroups": [
+    {
+      "query": "tag:#seedling",
+      "color": {
+        "a": 1,
+        "rgb": 9025610
+      }
+    },
+    {
+      "query": "tag:#budding",
+      "color": {
+        "a": 1,
+        "rgb": 14527027
+      }
+    },
+    {
+      "query": "tag:#evergreen",
+      "color": {
+        "a": 1,
+        "rgb": 2463062
+      }
+    }
+  ],
+  "showTags": false,
+  "showOrphans": true
+}

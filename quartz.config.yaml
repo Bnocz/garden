@@ -1,0 +1,27 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/jackyzha0/quartz/v5.5.0/quartz/plugins/quartz-plugins.schema.json
+extends: default
+configuration:
+  pageTitle: My Digital Garden
+  baseUrl: bnocz.github.io/garden
+  analytics: null
+  publishAssets: referenced
+  ignorePatterns:
+    - .obsidian
+    - .github
+    - Private
+    - private
+    - Templates
+    - templates
+    - Inbox
+    - README.md
+plugins:
+  - source: "@quartz-community/explicit-publish"
+    enabled: true
+  - source: "@quartz-community/tag-list"
+    enabled: true
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        Portfolio: https://bnocz.github.io
+        GitHub: https://github.com/Bnocz
+        LinkedIn: https://linkedin.com/in/bertramnocon
