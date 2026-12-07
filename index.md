@@ -15,5 +15,3 @@ This is my digital garden: notes that grow in public. Nothing here is finished; 
 - [[Learning in Public]]
 - [[Literature]]
 
-## Recently tended
-- [[Growth stages]]

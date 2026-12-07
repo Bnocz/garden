@@ -15,11 +15,52 @@ configuration:
     - Inbox
     - README.md
     - _to_delete
+  theme:
+    typography:
+      header: Fraunces
+      body: Source Sans Pro
+      code: IBM Plex Mono
+    # Forest night: same palette in both modes so the site is always dark
+    colors:
+      lightMode:
+        light: "#0f1a14"
+        lightgray: "#24352b"
+        gray: "#6f8a78"
+        darkgray: "#c9d6cc"
+        dark: "#e8efe9"
+        secondary: "#9cc5a1"
+        tertiary: "#e0a458"
+        highlight: rgba(156, 197, 161, 0.12)
+        textHighlight: "#e0a45855"
+      darkMode:
+        light: "#0f1a14"
+        lightgray: "#24352b"
+        gray: "#6f8a78"
+        darkgray: "#c9d6cc"
+        dark: "#e8efe9"
+        secondary: "#9cc5a1"
+        tertiary: "#e0a458"
+        highlight: rgba(156, 197, 161, 0.12)
+        textHighlight: "#e0a45855"
 plugins:
   - source: "@quartz-community/explicit-publish"
     enabled: true
   - source: "@quartz-community/tag-list"
     enabled: true
+  - source: "@quartz-community/darkmode"
+    enabled: false
+  - source: "@quartz-community/recent-notes"
+    enabled: true
+    options:
+      title: Recently tended
+      limit: 5
+      showTags: false
+      hideTagPages: true
+      hideFolderPages: true
+    layout:
+      position: afterBody
+      priority: 50
+      condition: is-index
   - source: "@quartz-community/footer"
     options:
       links:
