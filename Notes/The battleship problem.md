@@ -1,11 +1,11 @@
 ---
-title: "The battleship problem"
+title: The battleship problem
 stage: seedling
 tags:
   - seedling
 planted: 2026-12-07
 tended: 2026-12-07
-publish: false
+publish: true
 ---
 
 > [!summary] tldr

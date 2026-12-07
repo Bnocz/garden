@@ -1,11 +1,11 @@
 ---
-title: "How I use Claude Code day to day"
+title: How I use Claude Code day to day
 stage: seedling
 tags:
   - seedling
 planted: 2026-12-07
 tended: 2026-12-07
-publish: false
+publish: true
 ---
 
 > [!summary] tldr

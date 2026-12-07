@@ -13,6 +13,7 @@ This is my digital garden: notes that grow in public. Nothing here is finished; 
 - [[Software Development]]
 - [[TTRPGs and Game Design]]
 - [[Learning in Public]]
+- [[Literature]]
 
 ## Recently tended
 - [[Growth stages]]
